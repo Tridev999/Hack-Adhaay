@@ -4,7 +4,7 @@ import { Trophy, Users, Target, TrendingUp, Shield, Calendar } from "lucide-reac
 const features = [
   {
     icon: Trophy,
-    title: "ELO Rating System",
+    title: "Rating System",
     description: "Just like chess, earn and lose points based on your performance. Climb the ranks with every victory.",
     gradient: "from-primary to-primary/80",
   },
